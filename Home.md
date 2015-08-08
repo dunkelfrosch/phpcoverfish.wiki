@@ -1,0 +1,3 @@
+# Welcome to the PHPCoverFish wiki!
+
+here you will be found some further information round about my PHPCoverFish project like fully documentation, data structures and additional downloads ...
